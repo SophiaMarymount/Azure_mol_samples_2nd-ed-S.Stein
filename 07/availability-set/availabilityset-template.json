@@ -19,13 +19,13 @@
     "sshKeyData": {
       "type": "string",
       "metadata": {
-        "description": "Provide the SSH public key for your VM, such as the one created in the Azure Cloud Shell."
+        "description": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCa10g1ApIyXw37m/mCpP/n2LSp7skHpMfKk/7eImf0PfMksRRJNj3SGgsryOwHu3iQ0kGqgIVJoF0v3hDpy6w/XE1cbNWqauLL5VvnL8AZvesZmiOuBi5yC310U122WgeyX4IWY78b+V0bwCevZzbb7ImfVCnABCJKAVEOaUupygjjuDQCVQ3PzMb3iJDpP0+nXspFfY0Ct2MrlCqp5J8AXU/ALiuCIrnIxa23rOfB8RUCfQrnMQCGiqzv3I7tlgESrdn/oFEKvu5Lam8F7dL6mPB7BNXmwpYNAaWeWNvhJDqrrrAzcpE0+8OFfDMg7mMoKDuO5nt0J72mhkUU/0YCAhb2coi0Z0ZscfhP5m/6pfrFWaSS//Xv5RhUNdxdQR71IL+aWdCP8RFapJMzpdOFUwBScQtsC3XRBmm91iED+QEyhvDnR6HhoSxpPErHaTRN7X8K6qyRPcp244/kaT5f0AZSJNxK6IVArouRo4ob0A8ocGyyfHoiK8+Z8FJmj0E= generated-by-azure"
       }
     }
   },
   "variables": {
     "availabilitySetName": "azuremolavailabilityset",
-    "vmSize": "Standard_B1ms",
+    "vmSize": "Standard_B1s",
     "vmName": "vm",
     "ubuntuOSVersion": "18.04-LTS",
     "location": "[resourceGroup().location]",
@@ -155,3 +155,4 @@
     }
   ]
 }
+
